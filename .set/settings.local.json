@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo *)",
+      "Bash(echo \"expo pid $!\")",
+      "Bash(cat package.json)",
+      "Bash(cat app.json)",
+      "Bash(cat app.config.js app.config.ts)",
+      "Bash(chmod +x /tmp/db2.sh)",
+      "Bash(nohup bash /tmp/db2.sh)",
+      "Bash(disown)",
+      "Bash(chmod +x /tmp/mariadb_up.sh)",
+      "Bash(nohup bash /tmp/mariadb_up.sh)",
+      "Bash(curl -s --max-time 4 http://localhost:3000/)",
+      "Bash(tail -4 /tmp/backend.log)",
+      "Bash(pkill -f \"node server.js\")",
+      "Bash(nohup node server.js)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(ls src/auth/keycloak.js)",
+      "Bash(ls -d node_modules/expo-auth-session)",
+      "Bash(ls \"/Users/filoreti/.claude/projects/-Users-filoreti-Downloads-home-2-theatre-booking/memory/MEMORY.md\")",
+      "Bash(grep -l greetRow src/screens/HomeScreen.js)",
+      "Bash(grep -c greetRow src/screens/HomeScreen.js)",
+      "Bash(grep -c useKeycloakAuth src/screens/LoginScreen.js)",
+      "Bash(grep -c loginWithKeycloak src/context/AuthContext.js)",
+      "Bash(grep -c editReservationId src/screens/BookingScreen.js)",
+      "Bash(ls -d node_modules/expo-auth-session node_modules/expo-crypto node_modules/expo-web-browser)",
+      "Bash(echo \"count=$\\(wc -l < /tmp/ai2.txt\\)\")",
+      "Bash(tail -4 /tmp/ai.log)",
+      "Bash(lsof -nP -iTCP:3306)",
+      "Bash(pkill -f \"theatre-mysql\")",
+      "Bash(pkill -f datadir=__TRACKED_VAR__/.theatre-mysql)",
+      "Read(//Users/filoreti/Library/Android/sdk/emulator/**)",
+      "Bash(export ANDROID_HOME=/Users/filoreti/Library/Android/sdk)",
+      "Bash(./emulator -avd Pixel_8 -no-snapshot-save -netdelay none -netspeed full)"
+    ]
+  }
+}
